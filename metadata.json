@@ -1,0 +1,6 @@
+{
+  "name": "Mutamark ERP",
+  "description": "Integrated multi-business, multi-branch Enterprise Resource Planning platform for Mutamark Enterprises (Tanzania, TZS, 18% VAT, FIFO).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
